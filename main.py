@@ -1,21 +1,27 @@
 import os
 
-ENTRY = """1. BAKERY
-"FRESH BREAD AT DAWN"
-It sells warm loaves, still breathing steam onto the cold glass, flour dusting the sill like first snow.
-It actually says: someone woke at four so your morning could begin gently. The first customer is an old man who buys two, though he lives alone. One is for the neighbour who never asks.
+ENTRY = """1. THE LAUNDRY
+Poster: "WASH, DRY, FOLD - SAME DAY"
+It sells clean shirts by tonight.
+It actually says: bring us the week you could not carry. The owner folds a stranger's baby clothes last, slowly, as if returning them to a drawer she once knew.
 
-2. SHOE REPAIR
-"WE FIX WHAT YOU WALK IN"
-It sells new soles, stitched leather, heels that stop clicking on wet pavement.
-It actually says: not everything worn out is finished. A nurse brings the shoes she wore through three winters of night shifts. She does not want new ones. She wants proof she can keep going.
+2. THE KEY SHOP
+Poster: "KEYS CUT WHILE YOU WAIT"
+It sells copies of metal, two minutes each.
+It actually says: someone is locked out of somewhere they belong. A man tests his new key on air, turning nothing, and smiles before he leaves.
 
-3. FLOWER SHOP
-"FLOWERS FOR NO REASON"
-It sells tulips in paper, roses without a card, petals beaded with spray.
-It actually says: love does not need a date circled in red. A boy counts coins for one yellow tulip, then hides it behind his back, already smiling at a door that has not opened yet.
+3. THE NOODLE BAR
+Poster: "HOT SOUP. NO QUESTIONS."
+It sells broth, noodles, and a stool by the window.
+It actually says: sit down; you do not have to explain the day. The cook adds an egg to the bowl of the girl who always counts her coins twice.
 """
 
-os.makedirs("/output", exist_ok=True)
-with open("/output/entry.txt", "w", encoding="utf-8") as f:
-    f.write(ENTRY)
+
+def main():
+    os.makedirs("/output", exist_ok=True)
+    with open("/output/entry.txt", "w", encoding="ascii", newline="\n") as f:
+        f.write(ENTRY)
+
+
+if __name__ == "__main__":
+    main()
