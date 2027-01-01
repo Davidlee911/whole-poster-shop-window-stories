@@ -10,4 +10,4 @@ Three shop-window poster stories: what each shop sells, and what its poster actu
 
     python3 main.py
 
-Writes the entry text (735 characters, limit 1,000) to /output/entry.txt.
+Writes the entry text (779 characters, limit 1,000) to /output/entry.txt.
